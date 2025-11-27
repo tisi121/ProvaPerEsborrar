@@ -1,0 +1,127 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #2d5016;
+    margin: 0;
+    padding: 20px;
+}
+
+.contenedor {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+h2 {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.mesa {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.mano {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.cartas {
+    min-height: 60px;
+    margin: 10px 0;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.carta {
+    width: 70px;
+    height: 100px;
+    background-color: white;
+    border: 2px solid #333;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.carta.roja {
+    color: red;
+}
+
+.carta.negra {
+    color: black;
+}
+
+.carta-oculta {
+    background-color: #8b0000;
+    color: white;
+    font-size: 40px;
+}
+
+.carta .valor {
+    font-size: 28px;
+}
+
+.carta .palo {
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.puntos {
+    font-weight: bold;
+    color: #2d5016;
+    font-size: 18px;
+}
+
+.mensaje {
+    background-color: #ffd700;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.mensaje p {
+    margin: 0;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.botones {
+    text-align: center;
+}
+
+.botones form {
+    display: inline-block;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #45a049;
+}

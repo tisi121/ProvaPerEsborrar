@@ -1,6 +1,8 @@
 <?php
 session_start();
-
+/*
+Canvis del juego de Blackjack en PHP con soporte para sesiones.
+*/
 class Blackjack {
     private $deck;
     private $playerHand;
